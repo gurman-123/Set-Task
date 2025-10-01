@@ -42,3 +42,31 @@ Difference: {'orange', 'grapes', 'apple', 'cherry'}
 Length of fruits: 5
 Tropical after clear: set()
 ```
+
+# Task-2
+
+## Input:
+
+```
+s1= {1 ,2 ,3 ,4}
+s2= {3 ,4 ,5 ,6}
+print(s1,s2)
+s3 = s1.union(s2)
+print("Union: ",s3)
+x= s1.intersection(s2)
+print("Intersection: ",x)
+p= s1.difference(s2)
+print("Difference: ",p)
+s= s1.symmetric_difference(s2)
+print("Symmetric Difference: ",s)
+```
+
+## Output
+
+```
+{1, 2, 3, 4} {3, 4, 5, 6}
+Union:  {1, 2, 3, 4, 5, 6}
+Intersection:  {3, 4}
+Difference:  {1, 2}
+Symmetric Difference:  {1, 2, 5, 6}
+```
